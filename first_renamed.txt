@@ -2,3 +2,5 @@ This is version 1 of my project
 I want this to go into commit 2
 Changed by harry
 this is changed now
+this is from master
+this is added at bugfix branch
